@@ -1,0 +1,27 @@
+Aula  foi até o capitulo 6 - pag 193... Livro
+
+Estou na no capitulo 6 -  pag 193 livro em casa
+
+
+Pontos de relevancia:
+
+ - Um servidor web tem a capacidade de servir recursos para outros clientes.
+ 
+ - Processamento e Formulario
+ - GET e POST
+ 
+ - Expression language Taglibs
+ - Exibição de informação atraves de paginas JSP
+ - O uso de TagLibs (como a JSTL) é preferível porque evita misturar código Java (scriptlets) com tags HTML dentro do JSP, o que prejudicaria a leitura e a manutenção da aplicação.
+ 
+- PADRÕES DE PROJETO: Factory, DAO E MVC
+- SISTEMA PARA CONTROLE DE CLIENTES
+- ProjetoFinal - Disciplina.
+
+
+
+ 
+  
+  
+  
+  
